@@ -1,0 +1,11 @@
+const C = {
+  ink: '#2B1B12',    // dark brown text
+  green: '#6B4226',  // main brown (buttons, tabs, links)
+  mango: '#C98B3E',  // caramel accent
+  paper: '#FFFFFF',  // screen background
+  soft: '#F7EFE6',   // light cream for selected states
+  line: '#EADFD3',   // borders
+  mute: '#8A7768',   // secondary text
+  white: '#FFFFFF',
+  red: '#B3341F',
+};
